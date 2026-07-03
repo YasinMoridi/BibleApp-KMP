@@ -45,7 +45,6 @@ It follows modern Android development practices, utilizing **Material 3** for a 
 ### iOS
 Open the `iosApp` directory in Xcode and run the project.
 
-<!--
 ## 📱 Screenshots
 *(Add your screenshots to the `assets` folder to display them here)*
 
@@ -56,9 +55,9 @@ Open the `iosApp` directory in Xcode and run the project.
     <th>Bible Browser</th> 
   </tr>
   <tr>
-    <td><img src="assets/splash.png" width=240/></td> 
-    <td><img src="assets/home.png" width=240/></td>
-    <td><img src="assets/bible.png" width=240/></td>
+    <td><img src="screenshot/splash.png" width=240/></td> 
+    <td><img src="screenshot/home.png" width=240/></td>
+    <td><img src="screenshot/bible.png" width=240/></td>
   </tr>
   <tr>
     <th>Quiz Screen</th>
@@ -66,9 +65,9 @@ Open the `iosApp` directory in Xcode and run the project.
     <th>Mood Selector</th> 
   </tr>
   <tr>
-    <td><img src="assets/quiz.png" width=240/></td> 
-    <td><img src="assets/plans.png" width=240/></td>
-    <td><img src="assets/mood.png" width=240/></td>
+    <td><img src="screenshot/quiz.png" width=240/></td> 
+    <td><img src="screenshot/plans.png" width=240/></td>
+    <td><img src="screenshot/mood.png" width=240/></td>
   </tr>
 </table>
--->
+
