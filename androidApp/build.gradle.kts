@@ -12,7 +12,7 @@ kotlin {
     }
 }
 dependencies {
-    implementation(libs.navigation.compose)
+    implementation(libs.androidx.navigation.compose)
     implementation(projects.shared)
 
     implementation(libs.androidx.activity.compose)
