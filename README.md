@@ -1,4 +1,4 @@
-# 📖 BibleApp
+# 📖 BibleApp(Demo)
 
 ## 📜 Description  
 **BibleApp** is a modern, cross-platform spiritual companion designed to provide a seamless and immersive experience for Bible study, prayer, and faith growth.  
