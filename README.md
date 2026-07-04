@@ -46,7 +46,6 @@ It follows modern Android development practices, utilizing **Material 3** for a 
 Open the `iosApp` directory in Xcode and run the project.
 
 ## 📱 Screenshots
-*(Add your screenshots to the `assets` folder to display them here)*
 
 <table style="width:100%">
   <tr>
